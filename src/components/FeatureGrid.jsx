@@ -1,13 +1,10 @@
-import SectionHeading from "./SectionHeading";
 import {
   TrendingUp,
   MessageSquare,
   Zap,
   Star,
   Calendar,
-  LineChart,
   BarChart3,
-  Target,
   Lightbulb,
   DollarSign,
   Link,
@@ -82,7 +79,7 @@ const features = [
 
 export default function FeatureGrid() {
   return (
-    <section id="features" className="relative scroll-mt-20 pt-16">
+    <section id="features" className="relative scroll-mt-20 bg-transparent py-16 sm:py-20">
       <div className="text-center mb-16 transition-all duration-1000 opacity-100 translate-y-0">
         <p className="text-medium md:text-lg text-[#26F195] max-w-3xl mx-auto mb-3 leading-relaxed">
           What You Actually Get
@@ -97,7 +94,7 @@ export default function FeatureGrid() {
         </p>
       </div>
 
-      <div className="mt-10 grid gap-8 sm:grid-cols-2">
+      <div className="mt-10 grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
         {features.map((feature) => {
           const Icon = iconMap[feature.title] || TrendingUp;
           return (
@@ -105,7 +102,7 @@ export default function FeatureGrid() {
               key={feature.title}
               className="group rounded-xl p-6 transition border border-transparent hover:border-[#26f195] hover:scale-105"
             >
-              <div className="flex items-start gap-6">
+              <div className="flex items-center md:items-start lg:items-start gap-6">
                 <div class="shrink-0 p-3 rounded-2xl bg-[#26F195]/10 group-hover:bg-[#26F195]/20 transition-all duration-300 group-hover:scale-105 group-hover:rotate-12">
                   <Icon className="h-6 w-6 text-[#26F195]" />
                 </div>

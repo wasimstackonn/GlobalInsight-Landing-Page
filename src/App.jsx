@@ -7,6 +7,7 @@ import Steps from './components/Steps'
 import Pricing from './components/Pricing'
 import Faq from './components/Faq'
 import Footer from './components/Footer'
+import BottomCTA from './components/bottomCTA'
 
 function App() {
   return (
@@ -16,13 +17,14 @@ function App() {
         <main className="mt-10 space-y-16">
           <Hero />
           <FeatureGrid />
-          {/* <SearchPreview />
+          <SearchPreview />
           <Steps />
           <Pricing />
-          <Faq /> */}
+          <Faq />
+          <BottomCTA />
         </main>
       </div>
-      {/* <Footer /> */}
+      <Footer />
     </div>
   )
 }
